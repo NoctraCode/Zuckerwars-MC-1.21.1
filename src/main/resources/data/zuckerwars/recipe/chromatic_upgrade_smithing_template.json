@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "S*S",
+    "STS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "*": {
+      "item": "minecraft:nether_star"
+    },
+    "T": {
+      "item": "zuckerwars:chromatic_upgrade_smithing_template"
+    }
+  },
+  "result": {
+    "id": "zuckerwars:chromatic_upgrade_smithing_template",
+    "count": 2
+  }
+}

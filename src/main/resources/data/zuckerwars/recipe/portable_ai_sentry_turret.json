@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DBD",
+    "BBB",
+    "DBD"
+  ],
+  "key": {
+    "B": {
+      "item": "zuckerwars:zuckerborg_turret_barrel"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "zuckerwars:portable_ai_sentry_turret",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EBE",
+    "BBB",
+    "EBE"
+  ],
+  "key": {
+    "B": {
+      "item": "zuckerwars:zuckerborg_turret_barrel"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "result": {
+    "id": "zuckerwars:high_voltage_ai_sentry_turret",
+    "count": 1
+  }
+}
